@@ -130,7 +130,7 @@ The SMCWG will seek to make decisions when there is consensus and with due proce
 
 ### 8.	IPR Policy
 
-The SMCWG is subject to the CA/B Forum Intellectual Rights Policy v.1.3 or later (the “IPR Policy”). To promote the widest adoption of the CA/B Forum Guidelines, CA/B Forum seeks to issue Final Guidelines and Final Maintenance Guidelines that can be implemented, according to the IPR Policy, on a CA/B Forum Royalty-Free License basis. For information about exclusion of Essential Claims, see Section 4 of the IPR Policy.
+The SMCWG is subject to the CA/B Forum Intellectual Rights Policy v.1.4 or later (the “IPR Policy”). To promote the widest adoption of the CA/B Forum Guidelines, CA/B Forum seeks to issue Final Guidelines and Final Maintenance Guidelines that can be implemented, according to the IPR Policy, on a CA/B Forum Royalty-Free License basis. For information about exclusion of Essential Claims, see Section 4 of the IPR Policy.
 
 ### 9.	About this Charter
 
