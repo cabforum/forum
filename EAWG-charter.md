@@ -4,9 +4,9 @@ The mission of the **Entity Authentication Working Group** (the "EAWG") is to de
 
 **End date**: The EAWG is chartered indefinitely until it is dissolved as specified in Bylaw 5.3.2(3).
 
-**Initial Working Group Chair(s)**: TBD
+**Initial Working Group Chair(s)**: Adam Fiock (ssl.com)
 
-**Initial Team Contact(s)**: Stephen Davidson (DigiCert)
+**Initial Team Contact(s)**: Stephen Davidson (DigiCert), Trevoli Ponds-White (Amazon Web Services), Chad Dandar (Cisco Systems)
 
 **Meeting Schedule**: Generally a teleconference every two weeks, and Face to Face meetings in conjunction with Forum meetings.
 
