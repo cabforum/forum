@@ -6,7 +6,7 @@ The **mission** of the Entity Authentication Working Group (the "EAWG") is to de
 
 **Initial Working Group Chair(s)**: TBD
 
-**Initial Team Contact(s)**: TBD
+**Initial Team Contact(s)**: Stephen Davidson (DigiCert)
 
 **Meeting Schedule**: Generally a teleconference every two weeks, and Face to Face meetings in conjunction with Forum meetings.
 
