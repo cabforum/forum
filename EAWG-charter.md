@@ -1,6 +1,6 @@
-# Entity Authentication Working Group Charter
+# Entity Authentication Working Group Charter - Version 0.1
 
-The **mission** of the Entity Authentication Working Group (the "EAWG") is to develop, adopt, and maintain requirements for the issuance and management of certificates that assert the `id-kp-clientAuth` (OID 1.3.6.1.5.5.7.3.2) and/or `id-kp-serverAuth` (OID: 1.3.6.1.5.5.7.3.1) Extended Key Usages for uses outside web browsers (such as TLS authentication, EAP-TLS, IKEv2, and adjacent smart card logon deployments, among others). The requirements are intended to create a common, independently auditable trust framework so that relying parties other than the Issuer or Subscriber can authenticate remote servers and clients on the basis of consistent issuance practices rather than bilateral arrangements.
+The mission of the **Entity Authentication Working Group** (the "EAWG") is to develop, adopt, and maintain requirements for the issuance and management of certificates that assert the `id-kp-clientAuth` (OID 1.3.6.1.5.5.7.3.2) and/or `id-kp-serverAuth` (OID: 1.3.6.1.5.5.7.3.1) Extended Key Usages for uses outside web browsers (such as TLS authentication, EAP-TLS, IKEv2, and adjacent smart card logon deployments, among others). The requirements are intended to create a common, independently auditable trust framework so that relying parties other than the Issuer or Subscriber can authenticate remote servers and clients on the basis of consistent issuance practices rather than bilateral arrangements.
 
 **End date**: The EAWG is chartered indefinitely until it is dissolved as specified in Bylaw 5.3.2(3).
 
@@ -29,7 +29,7 @@ The Working Group will leverage existing work rather than duplicate it. Validati
 ### 1.2 **Success Criteria**
 
 * Publication of a use case and trust model report that identifies the authentication use cases requiring a shared trust framework, and the relying party communities that might consume certificates issued under it.
-* Prepare a ballot to create EAWG Baseline Requirements guidelines.
+* Prepare a ballot to adopt EAWG Baseline Requirements guidelines version 1.
 
 ### 1.3 **Minimum Requirements**
 
