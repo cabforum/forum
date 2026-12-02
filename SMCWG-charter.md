@@ -30,7 +30,7 @@ The objective of the SMCWG is to provide documents that describe an integrated s
 
 The authorized scope of the SMCWG SHALL be to discuss, adopt, and maintain policies, frameworks, and sets of standards related to the issuance and management of S/MIME certificates by CAs under a publicly trusted root.
 
-The primary deliverable of the SMCWG SHALL include the "Baseline Requirements for the Issuance and Management of Publicly-Trusted S/MIME Certificates" ("S/MIME BR")which SHALL be scoped as follows:
+The primary deliverable of the SMCWG SHALL include the "Baseline Requirements for the Issuance and Management of Publicly-Trusted S/MIME Certificates" ("S/MIME BR") which SHALL be scoped as follows:
 
 - Verification of control over email addresses;
 - Identity validation for natural persons and legal entities;
@@ -126,7 +126,7 @@ Most SMCWG teleconferences will focus on discussion of particular specifications
 
 ### 7.	Decision Process
 
-Ballots to amend the guidelines shall be conducted in accordance with Sections 2.3 and 2.4 of the Forum Bylaws.  On other matters, the SMCWG will seek to make decisions when there is consensus and with due process. The expectation is that, typically, the SMCWG Chair or other participant makes an initial proposal, which is then refined in discussion with the SMCWG participants, and consensus emerges with little formal voting being required. However, if a decision is necessary for timely progress, but consensus is not achieved after careful consideration of the range of views presented, the SMCWG Chair should put the question out for voting within the WG in accordance with Sections 2.3 and 2.4 of the Forum Bylaws and record a decision, along with any objections. The matter should then be considered resolved unless and until new information becomes available.
+Ballots to amend the S/MIME BR shall be conducted in accordance with Sections 2.3 and 2.4 of the Forum Bylaws.  On other matters, the SMCWG will seek to make decisions when there is consensus and with due process. The expectation is that, typically, the SMCWG Chair or other participant makes an initial proposal, which is then refined in discussion with the SMCWG participants, and consensus emerges with little formal voting being required. However, if a decision is necessary for timely progress, but consensus is not achieved after careful consideration of the range of views presented, the SMCWG Chair should put the question out for voting within the WG in accordance with Sections 2.3 and 2.4 of the Forum Bylaws and record a decision, along with any objections. The matter should then be considered resolved unless and until new information becomes available.
 
 ### 8.	IPR Policy
 
